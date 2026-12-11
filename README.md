@@ -19,7 +19,7 @@ Throughout the story, players can make a few choices and interact with Freminet.
 
 ## 2. Environmental Topics
 
-- The visual novel introduces several important topics:
+### The visual novel introduces several important topics:
 - Ocean warming: How rising ocean temperatures affect marine animals and coral reefs.
 - Sea level rise: How rising sea levels can affect coastal habitats and nesting areas.
 - Melting sea ice: How polar bears and other Arctic animals lose important parts of their habitats.
